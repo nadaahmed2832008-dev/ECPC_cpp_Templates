@@ -22,7 +22,7 @@ using namespace __gnu_pbds;
 //***********************************************//
 //My Macros!
 #define ll long long
-#define int ll //BE CAREFUL YOU May GET A MEMORY LIMIT! DON'T DO THIS UNDER ANY CIRCUMSTANCES!
+#define int ll //BE CAREFUL YOU MAY GET A MEMORY LIMIT! DON'T DO THIS UNDER ANY CIRCUMSTANCES!
 #define pb push_back
 #define pf push_front
 //#define el endl //This consumes time!
